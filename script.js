@@ -232,13 +232,37 @@ document.querySelectorAll('form').forEach(form => {
     let messageBody = "Hello Pathways! I would like to book a free consultation.\n\n*My Details:*\n";
     const formGroups = form.querySelectorAll('.fg');
     
+    let userName = "";
+
     formGroups.forEach(fg => {
       const label = fg.querySelector('label');
       const input = fg.querySelector('input, select, textarea');
       if (label && input && input.value.trim() !== "") {
-        messageBody += `*${label.innerText.trim()}:* ${input.value.trim()}\n`;
+        const labelText = label.innerText.trim();
+        messageBody += `*${labelText}:* ${input.value.trim()}\n`;
+        
+        if (!userName && (labelText.toLowerCase().includes('first name') || labelText.toLowerCase().includes('your name'))) {
+          userName = input.value.trim();
+        }
       }
     });
+
+    const successMsg = form.querySelector('.form-success-msg');
+    if (successMsg) {
+      if (userName) {
+        if (form.id === 'contactForm') {
+          successMsg.innerText = `Thank you, ${userName}! We will call you within 24 hours. 😊`;
+        } else {
+          successMsg.innerText = `Thank you, ${userName}! We have received your request! 😊`;
+        }
+      } else {
+        if (form.id === 'contactForm') {
+          successMsg.innerText = `Thank you! We will call you within 24 hours. 😊`;
+        } else {
+          successMsg.innerText = `Thank you! We have received your request! 😊`;
+        }
+      }
+    }
 
     const waUrl = `https://wa.me/9779749722138?text=${encodeURIComponent(messageBody)}`;
     window.open(waUrl, '_blank');
