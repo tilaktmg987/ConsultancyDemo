@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pathways Abroad — Study Beyond Borders</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock:ital@0;1&family=Cabinet+Grotesk:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor-dot"></div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="tb-left"><span><i class="ri-phone-line"></i> +977 1-4XXXXXX</span><span class="tb-sep">|</span><span><i class="ri-mail-line"></i> info@pathwaysabroad.com.np</span></div>
+  <div class="tb-right"><a href="#">Study Destinations</a><a href="#">Visa Guidelines</a><a href="#">Events</a><a href="#">Register for IELTS</a></div>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="index.html" class="nl">Pathways<span>.</span></a>
+  <div class="menu-btn" id="menuBtn"><span></span><span></span><span></span></div>
+  <ul class="nr" id="navMenu">
+    <li class="has-drop">
+      <a href="index.html#destinations">Top Destination <span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></span></a>
+      <ul class="nav-drop">
+        <li><a href="usa.html">Study in USA</a></li>
+        <li><a href="canada.html">Study in Canada</a></li>
+        <li><a href="australia.html">Study in Australia</a></li>
+        <li><a href="uk.html">Study in UK</a></li>
+        <li><a href="nz.html">Study in New Zealand</a></li>
+        <li class="view-all"><a href="destinations.html">View All Destinations →</a></li>
+      </ul>
+    </li>
+    <li class="has-drop">
+      <a href="tests.html">Test Preparation <span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></span></a>
+      <ul class="nav-drop">
+        <li><a href="ielts.html">IELTS</a></li>
+        <li><a href="pte.html">PTE</a></li>
+        <li><a href="gre.html">GRE</a></li>
+        <li><a href="toefl.html">TOEFL</a></li>
+        <li><a href="cae.html">CAE Exam</a></li>
+        <li class="view-all"><a href="tests.html">View All Tests →</a></li>
+      </ul>
+    </li>
+    <li class="has-drop">
+      <a href="consultancies.html">Best Consultancy <span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></span></a>
+      <ul class="nav-drop">
+        <li><a href="consultancy-canada.html">Best Consultancy for Canada</a></li>
+        <li><a href="consultancy-australia.html">Best Consultancy for Australia</a></li>
+        <li><a href="consultancy-usa.html">Best Consultancy for USA</a></li>
+        <li><a href="consultancy-uk.html">Best Consultancy for UK</a></li>
+        <li><a href="consultancy-germany.html">Best Consultancy for Germany</a></li>
+        <li class="view-all"><a href="consultancies.html">View All Consultancies →</a></li>
+      </ul>
+    </li>
+    <li class="has-drop">
+      <a href="scholarship-usa.html">Scholarships <span><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></span></a>
+      <ul class="nav-drop">
+        <li><a href="scholarship-usa.html">Scholarship For USA</a></li>
+        <li><a href="scholarship-canada.html">Scholarship For Canada</a></li>
+        <li><a href="scholarship-australia.html">Scholarship For Australia</a></li>
+        <li><a href="scholarship-uk.html">Scholarship For UK</a></li>
+        <li><a href="scholarship-nz.html">Scholarship For New Zealand</a></li>
+      </ul>
+    </li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="index.html#contact" class="ncta">Contact Us</a></li>
+  </ul>
+</nav>
+
+<!-- FLOATING CTA -->
+<a href="#contact" class="float-cta">
+  <span class="fc-ic"><i class="ri-survey-line"></i></span>
+  <span class="fc-tx">Get Free Counselling</span>
+</a>
+
+<!-- HERO -->
+<section class="hero" id="heroSec">
+  <div id="heroCanvas" class="hero-canvas"></div>
+  <div class="hero-left">
+    <h1 class="rv d1">
+      Empowering Your<br>
+      <span class="it">Global Education</span><br>
+      Journey.
+    </h1>
+    <p class="hero-sub rv d2">Ethical, proven, and dedicated guidance to top universities in Canada, Australia, UK & USA. We turn your ambitions into reality.</p>
+    <div class="hero-btns rv d3">
+      <a href="#contact" class="btn-primary">Speak With Us</a>
+      <a href="#destinations" class="btn-sec">Explore Courses</a>
+    </div>
+    
+    <div class="hero-stats rv d4">
+      <div class="hs"><div class="hs-num">20k+</div><div class="hs-lbl">Visas Approved</div></div>
+      <div class="hs"><div class="hs-num">15+</div><div class="hs-lbl">Years Experience</div></div>
+      <div class="hs"><div class="hs-num">300+</div><div class="hs-lbl">Global Partners</div></div>
+    </div>
+  </div>
+  
+  <div class="hero-right rv d2">
+    <div class="hr-img-wrap">
+      <img src="./hero_students.png" class="hero-img" alt="Students studying abroad">
+      
+      <!-- Floating bubbles -->
+      <div class="h-bubble hb1"><span class="hb-ico"><i class="ri-graduation-cap-line"></i></span> Top Universities</div>
+      <div class="h-bubble hb2"><span class="hb-ico"><i class="ri-flight-takeoff-line"></i></span> 98% Success Ratio</div>
+      <div class="h-bubble hb3"><span class="hb-ico"><i class="ri-star-smile-line"></i></span> 5-Star Reviews</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat"><div class="stat-n"><span class="cu" data-t="5000">0</span><sup>+</sup></div><div class="stat-l">Students Counseled</div></div>
+  <div class="stat"><div class="stat-n"><span class="cu" data-t="200">0</span><sup>+</sup></div><div class="stat-l">Partner Institutions</div></div>
+  <div class="stat"><div class="stat-n"><span class="cu" data-t="98">0</span><sup>%</sup></div><div class="stat-l">Visa Success Rate</div></div>
+  <div class="stat"><div class="stat-n"><span class="cu" data-t="10">0</span><sup>+</sup></div><div class="stat-l">Years of Experience</div></div>
+</div>
+
+<!-- LOGOS -->
+<div class="logos">
+  <div class="logos-lbl">Trusted by students heading to 200+ partner institutions</div>
+  <div style="overflow:hidden">
+    <div class="lt">
+      <div class="lc"><span>University of Toronto</span></div><div class="lc"><span>Humber College</span></div><div class="lc"><span>Seneca Polytechnic</span></div><div class="lc"><span>Univ. of Melbourne</span></div><div class="lc"><span>RMIT University</span></div><div class="lc"><span>Griffith University</span></div><div class="lc"><span>Univ. of Edinburgh</span></div><div class="lc"><span>Coventry University</span></div><div class="lc"><span>Ravensbourne London</span></div><div class="lc"><span>Northeastern Univ.</span></div><div class="lc"><span>Arizona State</span></div><div class="lc"><span>Conestoga College</span></div>
+      <div class="lc"><span>University of Toronto</span></div><div class="lc"><span>Humber College</span></div><div class="lc"><span>Seneca Polytechnic</span></div><div class="lc"><span>Univ. of Melbourne</span></div><div class="lc"><span>RMIT University</span></div><div class="lc"><span>Griffith University</span></div><div class="lc"><span>Univ. of Edinburgh</span></div><div class="lc"><span>Coventry University</span></div><div class="lc"><span>Ravensbourne London</span></div><div class="lc"><span>Northeastern Univ.</span></div><div class="lc"><span>Arizona State</span></div><div class="lc"><span>Conestoga College</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- DESTINATIONS -->
+<section class="sec destinations" id="destinations">
+  <div class="dest-intro">
+    <div>
+      <div class="stag rv">Our Destinations</div>
+      <h2 class="st rv d1">Where Will You<br><span class="it">Land?</span></h2>
+    </div>
+    <p class="rv d2">Four countries, endless possibilities. Each with its own pathway, culture, and opportunity — we help you choose the one that's right for you.</p>
+  </div>
+  <div class="dgrid">
+    <div class="dc rv d1" id="tilt-ca">
+      <div class="dc-inner">
+        <div class="dc-sky dc-sky-ca" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), url('./dest_ca.png') center/cover no-repeat; color: white; text-shadow: 0 2px 8px rgba(0,0,0,0.8);"><div class="dc-plane"></div><div class="dc-shine"></div><span class="dc-num">01</span><div class="dc-ico"><i class="ri-map-pin-line"></i></div></div>
+        <div class="dc-body"><span class="dc-flag"><i class="ri-flag-line"></i></span><div class="dc-name">Canada</div><div class="dc-desc">Affordable tuition, multicultural cities, and one of the strongest PR pathways for international graduates.</div><div class="dc-tags"><span class="dct">PR Pathway</span><span class="dct">24hr Work</span><span class="dct">PGWP 3yr</span></div></div>
+      </div>
+    </div>
+    <div class="dc rv d2" id="tilt-au">
+      <div class="dc-inner">
+        <div class="dc-sky dc-sky-au" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), url('./dest_au.png') center/cover no-repeat; color: white; text-shadow: 0 2px 8px rgba(0,0,0,0.8);"><div class="dc-plane"></div><div class="dc-shine"></div><span class="dc-num">02</span><div class="dc-ico"><i class="ri-map-pin-line"></i></div></div>
+        <div class="dc-body"><span class="dc-flag"><i class="ri-flag-line"></i></span><div class="dc-name">Australia</div><div class="dc-desc">Practical, industry-focused degrees in a safe and welcoming environment with strong post-study options.</div><div class="dc-tags"><span class="dct">GSV 2–4yr</span><span class="dct">48hr/fort</span><span class="dct">Skilled PR</span></div></div>
+      </div>
+    </div>
+    <div class="dc rv d3" id="tilt-uk">
+      <div class="dc-inner">
+        <div class="dc-sky dc-sky-uk" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), url('./dest_uk.png') center/cover no-repeat; color: white; text-shadow: 0 2px 8px rgba(0,0,0,0.8);"><div class="dc-plane"></div><div class="dc-shine"></div><span class="dc-num">03</span><div class="dc-ico"><i class="ri-map-pin-line"></i></div></div>
+        <div class="dc-body"><span class="dc-flag"><i class="ri-flag-line"></i></span><div class="dc-name">United Kingdom</div><div class="dc-desc">Globally respected 1-year Master's with strong research culture and a 2-year Graduate visa post-study.</div><div class="dc-tags"><span class="dct">1yr Masters</span><span class="dct">Grad Visa</span><span class="dct">20hr Work</span></div></div>
+      </div>
+    </div>
+    <div class="dc rv d4" id="tilt-us">
+      <div class="dc-inner">
+        <div class="dc-sky dc-sky-us" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), url('./dest_us.png') center/cover no-repeat; color: white; text-shadow: 0 2px 8px rgba(0,0,0,0.8);"><div class="dc-plane"></div><div class="dc-shine"></div><span class="dc-num">04</span><div class="dc-ico"><i class="ri-map-pin-line"></i></div></div>
+        <div class="dc-body"><span class="dc-flag"><i class="ri-flag-line"></i></span><div class="dc-name">United States</div><div class="dc-desc">World-leading research universities and diverse scholarship opportunities for the most ambitious students.</div><div class="dc-tags"><span class="dct">F1 Visa</span><span class="dct">OPT/STEM</span><span class="dct">Scholarships</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec process" id="process">
+  <div class="proc-wrap">
+    <div class="proc-left">
+      <div class="stag rv">How We Work</div>
+      <h2 class="st rv d1">Three Steps,<br><span class="it">One Dream</span></h2>
+      <p class="rv d2" style="margin-bottom: 32px;">We've simplified the entire journey — from confusion to campus — into three clear guided steps.</p>
+      <a href="#contact" class="btn-primary rv d3" style="display:inline-block;">Begin Today →</a>
+    </div>
+    <div class="psteps rv d1">
+      <div class="ps"><div class="ps-circle">1</div><div class="ps-b"><h4>Personalized Counseling</h4><p>We understand your profile, career goals, and budget deeply — then match you with the ideal country, university, and program.</p></div></div>
+      <div class="ps"><div class="ps-circle">2</div><div class="ps-b"><h4>Documents & Application</h4><p>We craft your SOP, compile all evidence, and manage every application deadline. Nothing slips through the cracks.</p></div></div>
+      <div class="ps"><div class="ps-circle">3</div><div class="ps-b"><h4>Visa & Pre-Departure</h4><p>Expert interview coaching, financial prep, and a full pre-departure briefing so you land with total confidence.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES BENTO -->
+<section class="sec services" id="services">
+  <div class="stag rv">What We Offer</div>
+  <h2 class="st rv d1">Everything You<br><span class="it">Need to Go</span></h2>
+  <div class="bento">
+    <div class="bt rv d1"><div class="bt-ico"><i class="ri-graduation-cap-line"></i></div><h4>University Selection</h4><p>Matched to 200+ partner institutions tailored precisely to your academic profile and career goals.</p></div>
+    <div class="bt rv d2"><div class="bt-ico"><i class="ri-file-text-line"></i></div><h4>SOP & Application</h4><p>We write compelling Statements of Purpose and guide every form with precision and expertise.</p></div>
+    <div class="bt bt-accent rv d3"><div class="bt-ico"><i class="ri-passport-line"></i></div><h4>Visa Guidance</h4><p>Step-by-step visa preparation, mock interviews, and financial documentation. 98% approval rate, verified.</p></div>
+    <div class="bt bt-wide rv d1">
+      <div class="bt-wide-inner">
+        <div class="bt-wide-img"><i class="ri-money-dollar-circle-line"></i></div>
+        <div><h4>Scholarship Planning</h4><p>We actively identify and help you apply for scholarships matched to your academic profile — significantly reducing your financial burden before you even land.</p></div>
+      </div>
+    </div>
+    <div class="bt rv d2"><div class="bt-ico"><i class="ri-pencil-ruler-2-line"></i></div><h4>Test Preparation</h4><p>Expert IELTS, PTE, TOEFL, SAT & GRE coaching. The critical first step in your journey.</p></div>
+    <div class="bt rv d3"><div class="bt-ico"><i class="ri-flight-takeoff-line"></i></div><h4>Pre-Departure Support</h4><p>Accommodation, banking, and community connections so you land ready, not lost.</p></div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="sec compare" id="compare">
+  <div class="stag rv">Side by Side</div>
+  <h2 class="st rv d1">Compare <span class="it">Your Options</span></h2>
+  <div class="ct-wrap rv d2">
+    <table class="ct">
+      <thead><tr>
+        <th>Factor</th>
+        <th><span class="fl2"><i class="ri-flag-line"></i></span><span class="fn">Canada</span></th>
+        <th><span class="fl2"><i class="ri-flag-line"></i></span><span class="fn">Australia</span></th>
+        <th><span class="fl2"><i class="ri-flag-line"></i></span><span class="fn">UK</span></th>
+        <th><span class="fl2"><i class="ri-flag-line"></i></span><span class="fn">USA</span></th>
+      </tr></thead>
+      <tbody>
+        <tr><td>Avg. Tuition/Year</td><td>CAD 15–30K</td><td>AUD 20–45K</td><td>GBP 12–25K</td><td>USD 20–55K</td></tr>
+        <tr><td>Master's Duration</td><td>1–2 years</td><td>1.5–2 years</td><td>1 year</td><td>1.5–2 years</td></tr>
+        <tr><td>Part-Time Work</td><td>24 hrs/week</td><td>48 hrs/fortnight</td><td>20 hrs/week</td><td>20 hrs on-campus</td></tr>
+        <tr><td>Post-Study Visa</td><td>PGWP — 3 yrs</td><td>GSV — 2–4 yrs</td><td>Graduate — 2 yrs</td><td>OPT/STEM 1–3 yrs</td></tr>
+        <tr><td>PR Pathway</td><td><span class="bg2">Strong <i class="ri-check-line"></i></span></td><td><span class="bg2">Strong <i class="ri-check-line"></i></span></td><td><span class="by2">Moderate</span></td><td><span class="br2">Difficult</span></td></tr>
+        <tr><td>Min. IELTS</td><td>6.0 – 6.5</td><td>6.0 – 6.5</td><td>6.0 – 6.5</td><td>6.5 – 7.0</td></tr>
+        <tr><td>Cost of Living</td><td>Medium</td><td>Medium–High</td><td>High (London)</td><td>High (varies)</td></tr>
+        <tr><td>Best For</td><td>PR + Affordable</td><td>Practical + PR</td><td>Short Prestige</td><td>Research + Tech</td></tr>
+      </tbody>
+    </table>
+    <p class="ct-note">* Approximate figures. Our counselors provide exact numbers for your specific profile.</p>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="sec team" id="team">
+  <div class="stag rv">Our Experts</div>
+  <h2 class="st rv d1">The People<br><span class="it">Behind Your Path</span></h2>
+  <div class="tgrid">
+    <div class="tc rv d1"><div class="tc-top" style="background:linear-gradient(140deg,#c8f5d8,#7dd8a0)"><div class="tc-init" style="color:rgba(45,106,79,.4)">DK</div><div class="tc-country"><i class="ri-flag-line"></i> Canada Specialist</div></div><div class="tc-body"><div class="tc-name">Dhiraj Kandel</div><div class="tc-role">Managing Director</div><div class="tc-bio">10+ years guiding Nepali students to Canada. Expert in PR pathways, PGWP, and Express Entry.</div></div><div class="tc-foot"><a href="#">LinkedIn</a><a href="#">WhatsApp</a></div></div>
+    <div class="tc rv d2"><div class="tc-top" style="background:linear-gradient(140deg,#fde8c0,#f5c063)"><div class="tc-init" style="color:rgba(146,64,14,.35)">PR</div><div class="tc-country"><i class="ri-flag-line"></i> Australia Specialist</div></div><div class="tc-body"><div class="tc-name">Priya Rana</div><div class="tc-role">Senior Counselor</div><div class="tc-bio">Former Melbourne student. Helps hundreds navigate GTE letters, course selection, and skilled migration.</div></div><div class="tc-foot"><a href="#">LinkedIn</a><a href="#">WhatsApp</a></div></div>
+    <div class="tc rv d3"><div class="tc-top" style="background:linear-gradient(140deg,#c8d8ff,#7095f5)"><div class="tc-init" style="color:rgba(30,58,138,.3)">AS</div><div class="tc-country"><i class="ri-flag-line"></i> UK Specialist</div></div><div class="tc-body"><div class="tc-name">Arun Sharma</div><div class="tc-role">UK Visa Specialist</div><div class="tc-bio">800+ UK Student Route visa approvals. Expert in CAS letters, financial evidence, and Graduate visa planning.</div></div><div class="tc-foot"><a href="#">LinkedIn</a><a href="#">WhatsApp</a></div></div>
+    <div class="tc rv d4"><div class="tc-top" style="background:linear-gradient(140deg,#ffc8c8,#f57070)"><div class="tc-init" style="color:rgba(153,27,27,.3)">SM</div><div class="tc-country"><i class="ri-flag-line"></i> USA Specialist</div></div><div class="tc-body"><div class="tc-name">Sita Maharjan</div><div class="tc-role">USA & Test Prep Lead</div><div class="tc-bio">IELTS certified trainer and F1 visa expert. Guides students through GRE, SAT, TOEFL and US applications.</div></div><div class="tc-foot"><a href="#">LinkedIn</a><a href="#">WhatsApp</a></div></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<div class="tstrip-outer">
+  <div style="padding:80px 72px 52px">
+    <div class="stag rv">Student Stories</div>
+    <h2 class="st rv d1">Voices of<br><span class="it">Those Who Made It</span></h2>
+  </div>
+  <div style="overflow:hidden"><div class="tstrip">
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"Pathways made my Canada dream real. Every step was clear and my counselor was always available. Got my study permit on the first try."</p><div class="tc-ft"><div class="tc-av">SR</div><div><div class="tc-nm">Saugat Rai</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Toronto, Canada</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"The SOP they crafted was exceptional. Got into my first-choice UK university with a partial scholarship. Truly life-changing guidance."</p><div class="tc-ft"><div class="tc-av">PM</div><div><div class="tc-nm">Priya Maharjan</div><div class="tc-ds"><i class="ri-map-pin-line"></i> London, UK</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"Confused between Australia and Canada. They laid out everything so clearly. Australia was absolutely the right call for my career."</p><div class="tc-ft"><div class="tc-av">BT</div><div><div class="tc-nm">Binod Tamang</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Melbourne, Australia</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"No hidden fees, zero surprises. My US visa was approved in 3 weeks. I'm now studying IT at a top Boston university."</p><div class="tc-ft"><div class="tc-av">AS</div><div><div class="tc-nm">Asmita Shrestha</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Boston, USA</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"Even after landing they helped me find accommodation and banking. This is not just a consultancy — they genuinely care."</p><div class="tc-ft"><div class="tc-av">RK</div><div><div class="tc-nm">Rohan Karki</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Calgary, Canada</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"My IELTS was below average but they found the perfect pathway program. Now I'm enrolled in a full Bachelor's in Sydney."</p><div class="tc-ft"><div class="tc-av">NK</div><div><div class="tc-nm">Nisha KC</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Sydney, Australia</div></div></div></div>
+    <!-- dup -->
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"Pathways made my Canada dream real. Every step was clear and my counselor was always available. Got my study permit on the first try."</p><div class="tc-ft"><div class="tc-av">SR</div><div><div class="tc-nm">Saugat Rai</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Toronto, Canada</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"The SOP they crafted was exceptional. Got into my first-choice UK university with a partial scholarship. Truly life-changing guidance."</p><div class="tc-ft"><div class="tc-av">PM</div><div><div class="tc-nm">Priya Maharjan</div><div class="tc-ds"><i class="ri-map-pin-line"></i> London, UK</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"Confused between Australia and Canada. They laid out everything so clearly. Australia was absolutely the right call for my career."</p><div class="tc-ft"><div class="tc-av">BT</div><div><div class="tc-nm">Binod Tamang</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Melbourne, Australia</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"No hidden fees, zero surprises. My US visa was approved in 3 weeks. I'm now studying IT at a top Boston university."</p><div class="tc-ft"><div class="tc-av">AS</div><div><div class="tc-nm">Asmita Shrestha</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Boston, USA</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"Even after landing they helped me find accommodation and banking. This is not just a consultancy — they genuinely care."</p><div class="tc-ft"><div class="tc-av">RK</div><div><div class="tc-nm">Rohan Karki</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Calgary, Canada</div></div></div></div>
+    <div class="tcard"><div class="tc-stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="tc-text">"My IELTS was below average but they found the perfect pathway program. Now I'm enrolled in a full Bachelor's in Sydney."</p><div class="tc-ft"><div class="tc-av">NK</div><div><div class="tc-nm">Nisha KC</div><div class="tc-ds"><i class="ri-map-pin-line"></i> Sydney, Australia</div></div></div></div>
+  </div></div>
+  <div style="height:80px"></div>
+</div>
+
+<!-- BIG MARQUEE -->
+<div class="marquee-sec">
+  <div class="mq-track">
+    <div class="mq-item">Study Abroad<div class="mq-dot"></div></div>
+    <div class="mq-item">Canada<div class="mq-dot"></div></div>
+    <div class="mq-item">Australia<div class="mq-dot"></div></div>
+    <div class="mq-item">United Kingdom<div class="mq-dot"></div></div>
+    <div class="mq-item">United States<div class="mq-dot"></div></div>
+    <div class="mq-item">Visa Success<div class="mq-dot"></div></div>
+    <div class="mq-item">Scholarships<div class="mq-dot"></div></div>
+    <div class="mq-item">Your Future Starts Here<div class="mq-dot"></div></div>
+    <div class="mq-item">Study Abroad<div class="mq-dot"></div></div>
+    <div class="mq-item">Canada<div class="mq-dot"></div></div>
+    <div class="mq-item">Australia<div class="mq-dot"></div></div>
+    <div class="mq-item">United Kingdom<div class="mq-dot"></div></div>
+    <div class="mq-item">United States<div class="mq-dot"></div></div>
+    <div class="mq-item">Visa Success<div class="mq-dot"></div></div>
+    <div class="mq-item">Scholarships<div class="mq-dot"></div></div>
+    <div class="mq-item">Your Future Starts Here<div class="mq-dot"></div></div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq">
+  <div class="stag rv">Common Questions</div>
+  <h2 class="st rv d1">Frequently <span class="it">Asked</span></h2>
+  <div class="fgrid">
+    <div class="fi rv"><div class="fi-q"><span class="fi-qt">What documents do I need to apply abroad?</span><span class="fi-ic">+</span></div><div class="fi-a"><div class="fi-ai">You'll need academic transcripts, valid passport, English scores (IELTS/PTE/TOEFL), a Statement of Purpose, letters of recommendation, financial sponsorship letter, and bank statement. We guide every step so nothing gets missed.</div></div></div>
+    <div class="fi rv d1"><div class="fi-q"><span class="fi-qt">How long does the visa process take?</span><span class="fi-ic">+</span></div><div class="fi-a"><div class="fi-ai">Canada: 8–12 weeks. Australia: 4–8 weeks. UK: 3–6 weeks. USA: 2 weeks to several months. We always recommend starting as early as possible to avoid delays.</div></div></div>
+    <div class="fi rv d1"><div class="fi-q"><span class="fi-qt">What is the minimum IELTS score required?</span><span class="fi-ic">+</span></div><div class="fi-a"><div class="fi-ai">Most require 6.0–6.5 overall for undergrad and 6.5–7.0 for postgrad. Some pathway programs accept lower. We match you with programs that fit your current English level perfectly.</div></div></div>
+    <div class="fi rv d2"><div class="fi-q"><span class="fi-qt">Can I work while studying abroad?</span><span class="fi-ic">+</span></div><div class="fi-a"><div class="fi-ai">Yes! Canada: 24 hrs/week. Australia: 48 hrs/fortnight. UK & USA: 20 hrs during term. Part-time work significantly helps cover your living costs abroad.</div></div></div>
+    <div class="fi rv d2"><div class="fi-q"><span class="fi-qt">Are there scholarships for Nepali students?</span><span class="fi-ic">+</span></div><div class="fi-a"><div class="fi-ai">Absolutely. Many universities offer merit and need-based scholarships. We actively search for scholarships matching your profile and help you apply for every eligible one.</div></div></div>
+    <div class="fi rv d3"><div class="fi-q"><span class="fi-qt">What if my visa gets rejected?</span><span class="fi-ic">+</span></div><div class="fi-a"><div class="fi-ai">A rejection isn't the end. We analyze the refusal, strengthen the application, and guide the re-application. Our 98% success rate means rejections rarely happen when you work with us.</div></div></div>
+    <div class="fi rv d3"><div class="fi-q"><span class="fi-qt">How much does your service cost?</span><span class="fi-ic">+</span></div><div class="fi-a"><div class="fi-ai">First consultation is 100% free. All fees are transparent and communicated clearly upfront. No hidden charges — ever. We share a full breakdown before you commit to anything.</div></div></div>
+    <div class="fi rv d4"><div class="fi-q"><span class="fi-qt">Can I bring my spouse or family?</span><span class="fi-ic">+</span></div><div class="fi-a"><div class="fi-ai">Yes. Canada, Australia, and UK have clear dependent visa pathways. We handle dependent applications alongside yours for a smooth, coordinated, stress-free process.</div></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="stag rv">Get In Touch</div>
+  <h2 class="st rv d1">Start Your <span class="it">Free Consultation</span></h2>
+  <div class="cgrid">
+    <div class="rv d1">
+      <div class="cl"><h3>Let's plan your future together</h3><p>Our expert counselors guide you through every option — from choosing the right country to your first day on campus. Always free, always honest.</p></div>
+      <div class="cdet"><div class="cdet-ico"><i class="ri-map-pin-line"></i></div><div class="cdet-t"><strong>Head Office</strong><span>New Baneshwor, Kathmandu, Nepal</span></div></div>
+      <div class="cdet"><div class="cdet-ico"><i class="ri-phone-line"></i></div><div class="cdet-t"><strong>Phone / WhatsApp</strong><span>+977 98XXXXXXXX</span></div></div>
+      <div class="cdet"><div class="cdet-ico"><i class="ri-mail-line"></i></div><div class="cdet-t"><strong>Email</strong><span>info@pathwaysabroad.com.np</span></div></div>
+      <div class="cdet"><div class="cdet-ico"><i class="ri-time-line"></i></div><div class="cdet-t"><strong>Hours</strong><span>Sunday – Friday, 9:00 AM – 6:00 PM</span></div></div>
+    </div>
+    <div class="rv d2">
+      <div class="frow3"><div class="fg"><label class="fl2">First Name</label><input type="text" class="fi3" placeholder="Ram"></div><div class="fg"><label class="fl2">Last Name</label><input type="text" class="fi3" placeholder="Sharma"></div></div>
+      <div class="fg"><label class="fl2">Email Address</label><input type="email" class="fi3" placeholder="ram@example.com"></div>
+      <div class="fg"><label class="fl2">Phone / WhatsApp</label><input type="tel" class="fi3" placeholder="+977 98XXXXXXXX"></div>
+      <div class="frow3">
+        <div class="fg"><label class="fl2">Destination</label><select class="fi3 fsel3"><option value="">Select Country</option><option>Canada</option><option>Australia</option><option>United Kingdom</option><option>United States</option><option>Not Sure Yet</option></select></div>
+        <div class="fg"><label class="fl2">Qualification</label><select class="fi3 fsel3"><option value="">Select Level</option><option>+2 Graduate</option><option>Bachelor's Graduate</option><option>Master's Graduate</option></select></div>
+      </div>
+      <div class="fg"><label class="fl2">Message (Optional)</label><textarea class="fi3" placeholder="Your goals and timeline..."></textarea></div>
+      <button class="fsub3">Book My Free Consultation</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div><a href="#" class="fbl">Pathways<span>.</span></a><p class="fbd">Nepal's trusted study abroad consultancy since 2015. Guiding students to Canada, UK, USA & Australia. Ethical. Transparent. Proven.</p><div class="fsocs"><a href="#" class="fsoc">f</a><a href="#" class="fsoc">in</a><a href="#" class="fsoc">ig</a><a href="#" class="fsoc">yt</a></div></div>
+    <div class="fc"><h5>Destinations</h5><ul><li><a href="#">Study in Canada</a></li><li><a href="#">Study in Australia</a></li><li><a href="#">Study in UK</a></li><li><a href="#">Study in USA</a></li></ul></div>
+    <div class="fc"><h5>Services</h5><ul><li><a href="#">University Selection</a></li><li><a href="#">SOP Assistance</a></li><li><a href="#">Visa Guidance</a></li><li><a href="#">Scholarships</a></li><li><a href="#">Test Prep</a></li></ul></div>
+    <div class="fc"><h5>Company</h5><ul><li><a href="#">About Us</a></li><li><a href="#">Our Team</a></li><li><a href="#">Blog</a></li><li><a href="#">Contact</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="fb">
+    <p>© 2026 Pathways Abroad Consultancy. All rights reserved.</p>
+    <div class="fbs"><span class="fbdg">MoE Licensed</span><span class="fbdg">ICEF Accredited</span><span class="fbdg">Est. 2015</span></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/9779851273832" target="_blank" class="wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span class="wa-t">Chat on WhatsApp</span></a>
+<a href="#contact" class="fcta">Free Consultation</a>
+
+<div class="pop" id="popOv">
+  <div class="pop-box">
+    <div class="pop-head"><div class="pop-ey">Limited Free Spots</div><h3 class="pop-title">Plan Your <em>Journey Abroad</em></h3><button class="pop-x" id="popX">✕</button></div>
+    <div class="pop-body">
+      <div class="pop-perks"><div class="pp">100% Free</div><div class="pp">No Obligation</div><div class="pp">Expert Counselor</div></div>
+      <div class="fg"><label class="fl2" style="color:var(--mu)">Your Name</label><input type="text" class="fi3" style="background:var(--g);border-color:var(--br);color:var(--n)" placeholder="Ram Sharma"></div>
+      <div class="fg"><label class="fl2" style="color:var(--mu)">Phone / WhatsApp</label><input type="tel" class="fi3" style="background:var(--g);border-color:var(--br);color:var(--n)" placeholder="+977 98XXXXXXXX"></div>
+      <div class="fg"><label class="fl2" style="color:var(--mu)">Where to study?</label><select class="fi3 fsel3" style="background:var(--g);border-color:var(--br);color:var(--n)"><option value="">Select Destination</option><option>Canada</option><option>Australia</option><option>United Kingdom</option><option>United States</option><option>Not Sure Yet</option></select></div>
+      <button class="fsub3" style="background:var(--n)" onclick="document.getElementById('popOv').classList.remove('show')">Book My Free Consultation →</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
